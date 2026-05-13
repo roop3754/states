@@ -1,0 +1,20 @@
+@charset "utf-8";
+
+body {
+    background-color: rgb(241, 181, 226);
+    text-align: center;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    height: 100svh;
+    font-size: 35px;
+}
+
+input[type=button] {
+    background-color: pink;
+    &:disabled {
+        background-color: blueviolet;
+        cursor: not-allowed;
+    }
+}
+
